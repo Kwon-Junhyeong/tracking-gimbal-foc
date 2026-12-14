@@ -33,7 +33,7 @@ When two people are in view, the gimbal keeps following one of them. The target 
 Read clockwise from the camera. Dashed boxes run on the Raspberry Pi, navy boxes are the STM32 firmware in this repository, and gray boxes are hardware. The encoder angle (orange) closes the motor loop every 1 ms; the camera rides on the tilt axis, so every new frame closes the tracking loop.
 
 - **Existing, used as they are:** Ultralytics YOLOv8n with its tracking mode, a GStreamer camera pipeline, the STM32 HAL and STM32CubeMX. The FOC and SVPWM steps follow the approach of the SimpleFOC library, rewritten in C on the STM32 HAL.
-- **Developed:** the split between the two processors and the USART link, the STM32 firmware in this repository (command parser, ramp and target, PD position loop, FOC with SVPWM, encoder reads, power-up alignment), the 3D-printed frame and the integration. The tracking program on the Raspberry Pi is the team's vision part and is not in this repository.
+- **Developed:** the split between the two processors and the USART link, the STM32 firmware in this repository (command parser, ramp and target, PD position loop, FOC with SVPWM, encoder reads, power-up alignment), the 3D-printed frame and the integration.
 
 ## Hardware
 
